@@ -27,7 +27,7 @@
       ],
       "sourceName": "State election office via Open America",
       "sourceUrl": "https://openamerica.io/elections/api/",
-      "sourceUpdatedAt": "2026-11-30T04:00:10+00:00"
+      "sourceUpdatedAt": "2026-11-30T15:15:23+00:00"
     },
     "TX": {
       "status": "reporting",
@@ -650,24 +650,24 @@
         "status": "reporting",
         "candidates": [
           {
-            "name": "Roy Cooper",
-            "party": "D",
-            "votes": 2480640
-          },
-          {
-            "name": "Shannon W. Bray",
-            "party": "LIB",
-            "votes": 56084
+            "name": "Michael Dublin",
+            "party": "GRE",
+            "votes": 36713
           },
           {
             "name": "Michael Whatley",
             "party": "R",
-            "votes": 1648870
+            "votes": 1648867
           },
           {
-            "name": "Michael Dublin",
-            "party": "GRE",
-            "votes": 36710
+            "name": "Roy Cooper",
+            "party": "D",
+            "votes": 2480649
+          },
+          {
+            "name": "Shannon W. Bray",
+            "party": "LIB",
+            "votes": 56085
           }
         ],
         "sourceUrl": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip"
@@ -726,7 +726,7 @@
         ],
         "sourceName": "State election office via Open America",
         "sourceUrl": "https://openamerica.io/elections/api/",
-        "sourceUpdatedAt": "2026-11-30T04:00:10+00:00"
+        "sourceUpdatedAt": "2026-11-30T15:15:23+00:00"
       }
     },
     "OH": {
