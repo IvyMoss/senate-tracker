@@ -158,26 +158,24 @@
     },
     "KS": {
       "status": "reporting",
+      "sourceUrl": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
       "candidates": [
         {
           "name": "Adam Hamilton",
           "party": "D",
-          "votes": 561143
+          "votes": 572401
         },
         {
           "name": "Roger Marshall",
           "party": "R",
-          "votes": 505558
+          "votes": 512385
         },
         {
           "name": "David C Graham",
-          "party": "Libertarian",
-          "votes": 33195
+          "party": "L",
+          "votes": 33947
         }
-      ],
-      "sourceUpdatedAt": "2026-11-24T17:43:34.887000+00:00",
-      "sourceName": "civicAPI",
-      "sourceUrl": "https://civicapi.org/api/v2/race/87162"
+      ]
     },
     "ME": {
       "status": "ranked_choice_pending",
@@ -543,6 +541,27 @@
         "sourceUpdatedAt": "2026-11-24T17:43:34.887000+00:00",
         "sourceName": "civicAPI",
         "sourceUrl": "https://civicapi.org/api/v2/race/87162"
+      },
+      "official": {
+        "status": "reporting",
+        "sourceUrl": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+        "candidates": [
+          {
+            "name": "Adam Hamilton",
+            "party": "D",
+            "votes": 572401
+          },
+          {
+            "name": "Roger Marshall",
+            "party": "R",
+            "votes": 512385
+          },
+          {
+            "name": "David C Graham",
+            "party": "L",
+            "votes": 33947
+          }
+        ]
       }
     },
     "ME": {
